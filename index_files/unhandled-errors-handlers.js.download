@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <link href="https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/690cc191d6784ef6a7d2f769/f592a92cb_logo.png" rel="icon" type="image/svg+xml"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   Apex Arena
+  </title>
+  <script crossorigin="" src="/assets/index-ojfkEzhq.js" type="module">
+  </script>
+  <link crossorigin="" href="/assets/index-DuDaqUC6.css" rel="stylesheet"/>
+  <script async="true" data-app-id="690cc191d6784ef6a7d2f769" data-platform-url="https://app.base44.com" src="/badge.js">
+  </script>
+ </head>
+ <body>
+  <div id="root">
+  </div>
+  <script src="/node_modules/@base44/vite-plugin/dist/injections/unhandled-errors-handlers.js" type="module">
+  </script>
+ </body>
+</html>
